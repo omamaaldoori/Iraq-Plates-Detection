@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+celery
+redis
+numpy
+opencv-python
+Pillow
+ultralytics
+scikit-learn
+python-multipart
+python-dotenv

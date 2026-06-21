@@ -1,0 +1,6 @@
+wsl
+source venv/bin/activate
+celery -A tasks worker --loglevel=info
+python3 main.py
+python3 cropping/cropping.py
+python3 detect/detect.py
